@@ -5,8 +5,6 @@
 **Pizzakaufen** on GitHub and Discord.  
 FiveM developer and graphic designer from Germany 🇩🇪.
 
-I build FiveM resources and the interfaces around them, and I work across Android, web, servers, and on-device AI.
-
 <p>
   <a href="https://github.com/Pizzakaufen?tab=followers">
     <img src="https://img.shields.io/github/followers/Pizzakaufen?color=181717&amp;label=Follow&amp;logo=github&amp;logoColor=fff&amp;style=for-the-badge" alt="GitHub followers">
@@ -56,37 +54,28 @@ I build FiveM resources and the interfaces around them, and I work across Androi
   <img src="https://img.shields.io/badge/Open%20Source-181717?style=for-the-badge&amp;logo=opensourceinitiative&amp;logoColor=white" alt="Open source">
 </p>
 
-## 🚀 Featured project
+## 🚀 Berichtly
 
-### Berichtly `6.1`
+<p>
+  <img src="https://img.shields.io/badge/Flagship-181717?style=for-the-badge" alt="Flagship">
+  <img src="https://img.shields.io/badge/v6.1-181717?style=for-the-badge" alt="Version 6.1">
+  <img src="https://img.shields.io/badge/versionCode%2023-181717?style=for-the-badge" alt="versionCode 23">
+  <img src="https://img.shields.io/badge/Fully%20local-181717?style=for-the-badge" alt="Fully local">
+  <img src="https://img.shields.io/badge/No%20server%20required-181717?style=for-the-badge" alt="No server required">
+</p>
 
-Berichtly is my Android app for a vocational training log (Berichtsheft), built with Kotlin and Jetpack Compose. Version 6.1 keeps the log on the device. This release covers a learning mode, reminders for incomplete reports and backups, accessibility options (contrast, reduced motion, guided help), text snippets, a change log, PDF Studio, and optional on-device AI.
+Android app for a vocational training log (Berichtsheft), in Kotlin and Jetpack Compose. Version 6.1 (versionCode 23) runs entirely on the device: learning mode, reminders for incomplete reports and backups, accessibility (contrast, reduced motion, guided help), text snippets, a change log, PDF Studio, and optional on-device AI. Private repository.
 
-The repository is private.
+**BerichtlyServer 3.0.0** is an optional companion backend (Node.js, Fastify, PostgreSQL) for accounts, reports, sync, and review by companies and vocational schools. Private repository. The app does not use it.
 
-### BerichtlyServer `3.0.0`
+## 📂 Public repositories
 
-BerichtlyServer is the companion Linux backend for Berichtly: a Node.js service (Fastify) with PostgreSQL. Version 3.0.0 handles accounts, daily and weekly reports, synchronization, and organization workflows for companies and vocational schools, including submitting and reviewing weekly reports.
-
-The repository is private. The current app release does not require the server.
-
-## 📂 Public projects
-
-### [pizzakaufen.github.io](https://github.com/Pizzakaufen/pizzakaufen.github.io)
-
-Personal website at [pizzakaufen.github.io](https://pizzakaufen.github.io/). Static HTML, CSS, and a little vanilla JavaScript — no frameworks, no dependencies, no tracking.
-
-### [Project-Reload](https://github.com/Pizzakaufen/Project-Reload)
-
-Public repository licensed under GPL-3.0. The README contains only the project title.
-
-### [mercy-framework](https://github.com/Pizzakaufen/mercy-framework)
-
-Public fork. The repository describes Mercy Framework as a FiveM framework released by Mercy Collective (NoPixel-inspired), including a voice server, under GPL-3.0.
-
-### [fivem-vehiclehud](https://github.com/Pizzakaufen/fivem-vehiclehud)
-
-Public fork. The repository describes it as a simple FiveM HUD for vehicles.
+| Repository | About |
+| --- | --- |
+| [pizzakaufen.github.io](https://github.com/Pizzakaufen/pizzakaufen.github.io) | Personal site at [pizzakaufen.github.io](https://pizzakaufen.github.io/). Static HTML, CSS, and vanilla JavaScript. No frameworks, dependencies, or tracking. |
+| [Project-Reload](https://github.com/Pizzakaufen/Project-Reload) | Public repository under GPL-3.0. The README contains only the title. |
+| [mercy-framework](https://github.com/Pizzakaufen/mercy-framework) | Public fork. FiveM framework from Mercy Collective (NoPixel-inspired), with a voice server. GPL-3.0. |
+| [fivem-vehiclehud](https://github.com/Pizzakaufen/fivem-vehiclehud) | Public fork. A simple FiveM HUD for vehicles. |
 
 ## 📊 GitHub stats
 
