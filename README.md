@@ -1,200 +1,94 @@
-## 👋 Hi, I'm Pizzakaufen
+## 👋 Hi, I'm Hagen Böttcher
 
 > «It's not a bug — it's a feature. 🔥»
 
-I'm Hagen, also known online as Pizzakaufen.  
-I'm a developer from Germany 🇩🇪 focused on FiveM, Android development, web technologies, server infrastructure, AI and UI/UX design.
+**Pizzakaufen** on GitHub and Discord.  
+FiveM developer and graphic designer from Germany 🇩🇪.
 
-I enjoy turning ideas into complete projects — from the first concept and interface design to backend systems, databases and deployment.
+I build FiveM resources and the interfaces around them, and I work across Android, web, servers, and on-device AI.
 
 <p>
   <a href="https://github.com/Pizzakaufen?tab=followers">
-    <img src="https://img.shields.io/github/followers/Pizzakaufen?color=333&amp;label=Follow&amp;logo=github&amp;logoColor=fff&amp;style=for-the-badge" alt="GitHub followers">
+    <img src="https://img.shields.io/github/followers/Pizzakaufen?color=181717&amp;label=Follow&amp;logo=github&amp;logoColor=fff&amp;style=for-the-badge" alt="GitHub followers">
   </a>
-  <a href="pizzakaufen.github.io">
-    <img src="https://img.shields.io/website?label=pizzakaufen.github.io&amp;style=for-the-badge&amp;url=https%3A%2F%2Fprojectreload.de" alt="Website status">
+  <a href="https://github.com/Pizzakaufen">
+    <img src="https://img.shields.io/badge/GitHub-Pizzakaufen-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Profile">
   </a>
-</p>
-
-<p>
+  <a href="https://pizzakaufen.github.io/">
+    <img src="https://img.shields.io/website?label=pizzakaufen.github.io&amp;style=for-the-badge&amp;url=https%3A%2F%2Fpizzakaufen.github.io" alt="Website status">
+  </a>
   <a href="https://discord.com/users/1429086075435089976">
-    <img src="https://img.shields.io/badge/Discord-Profile-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord Profile">
+    <img src="https://img.shields.io/badge/Discord-Pizzakaufen-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord Profile">
   </a>
   <img src="https://api.statusbadges.me/badge/status/1429086075435089976?style=for-the-badge" alt="Discord live presence status badge">
   <img src="https://api.statusbadges.me/badge/playing/1429086075435089976?style=for-the-badge" alt="Discord live presence activity badge">
-  <a href="https://github.com/Pizzakaufen">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Profile">
-  </a>
+</p>
+
+## 🛠️ Skills
+
+<p>
+  <img src="https://img.shields.io/badge/FiveM-181717?style=for-the-badge&amp;logo=fivem&amp;logoColor=white" alt="FiveM">
+  <img src="https://img.shields.io/badge/Android-181717?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-181717?style=for-the-badge&amp;logo=jetpackcompose&amp;logoColor=white" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Kotlin-181717?style=for-the-badge&amp;logo=kotlin&amp;logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Flutter-181717?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Flutter">
 </p>
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" alt="Lua" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40">
+  <img src="https://img.shields.io/badge/React-181717?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React">
+  <img src="https://img.shields.io/badge/NUI-181717?style=for-the-badge" alt="NUI">
+  <img src="https://img.shields.io/badge/C%23-181717?style=for-the-badge&amp;logo=csharp&amp;logoColor=white" alt="C#">
+  <img src="https://img.shields.io/badge/.NET-181717?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt=".NET">
+  <img src="https://img.shields.io/badge/Node.js-181717?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
 </p>
-
-## ⚙️ Frameworks & Technologies
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt=".NET" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40">
+  <img src="https://img.shields.io/badge/MySQL-181717?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/MariaDB-181717?style=for-the-badge&amp;logo=mariadb&amp;logoColor=white" alt="MariaDB">
+  <img src="https://img.shields.io/badge/Linux-181717?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/Windows%20Server-181717?style=for-the-badge&amp;logo=windows&amp;logoColor=white" alt="Windows Server">
 </p>
 
-## 🎮 FiveM
+<p>
+  <img src="https://img.shields.io/badge/AI%20%26%20LLMs-181717?style=for-the-badge" alt="AI and LLMs">
+  <img src="https://img.shields.io/badge/UI%2FUX-181717?style=for-the-badge" alt="UI/UX">
+  <img src="https://img.shields.io/badge/Graphic%20Design-181717?style=for-the-badge" alt="Graphic design">
+  <img src="https://img.shields.io/badge/Open%20Source-181717?style=for-the-badge&amp;logo=opensourceinitiative&amp;logoColor=white" alt="Open source">
+</p>
 
-- Lua
-- C#
-- FiveM Native APIs
-- NUI
-- React / JSX
-- Custom server systems
-- MySQL / MariaDB
-- Discord integrations
-- Server administration
-- Resource development
-- Anti-Cheat systems
-- Performance optimization
+## 🚀 Featured project
 
-## 📱 Android
+### Berichtly `6.1`
 
-- Kotlin
-- Jetpack Compose
-- Material 3
-- Android Studio
-- Modern Android UI
-- Offline-first applications
-- Local data storage
-- On-device AI concepts
-- CPU / RAM optimization
-- NPU integration concepts
+Berichtly is my Android app for a vocational training log (Berichtsheft), built with Kotlin and Jetpack Compose. Version 6.1 keeps the log on the device. This release covers a learning mode, reminders for incomplete reports and backups, accessibility options (contrast, reduced motion, guided help), text snippets, a change log, PDF Studio, and optional on-device AI.
 
-## 🌐 Web & Backend
+The repository is private.
 
-- React
-- JavaScript / TypeScript
-- HTML / CSS
-- C# / .NET
-- Node.js
-- REST APIs
-- MySQL
-- MariaDB
-- Web dashboards
-- NUI applications
+### BerichtlyServer `3.0.0`
 
-## 🖥️ Infrastructure
+BerichtlyServer is the companion Linux backend for Berichtly: a Node.js service (Fastify) with PostgreSQL. Version 3.0.0 handles accounts, daily and weekly reports, synchronization, and organization workflows for companies and vocational schools, including submitting and reviewing weekly reports.
 
-- Debian
-- Ubuntu
-- Windows Server
-- SSH
-- Pterodactyl
-- txAdmin
-- Node.js
-- .NET
-- MySQL / MariaDB
-- Self-hosted services
+The repository is private. The current app release does not require the server.
 
----
+## 📂 Public projects
 
-## 🚀 Featured Projects
+### [pizzakaufen.github.io](https://github.com/Pizzakaufen/pizzakaufen.github.io)
 
-### 🤖 BerichtsAI
+Personal website at [pizzakaufen.github.io](https://pizzakaufen.github.io/). Static HTML, CSS, and a little vanilla JavaScript — no frameworks, no dependencies, no tracking.
 
-BerichtsAI is an Android application focused on creating vocational training reports with the help of AI.
+### [Project-Reload](https://github.com/Pizzakaufen/Project-Reload)
 
-The goal is to make creating weekly reports faster and easier while keeping the application simple to use.
+Public repository licensed under GPL-3.0. The README contains only the project title.
 
-#### ✨ Features & Concepts
+### [mercy-framework](https://github.com/Pizzakaufen/mercy-framework)
 
-- 🤖 AI-assisted report generation
-- 🎤 Speech input
-- 📅 Automatic weekly reports
-- 🧠 Local AI / LLM support
-- 📦 Downloadable AI models
-- 📱 Modern Android interface
-- ✨ Smooth animations
-- 🌙 Dark Mode
-- ⚙️ CPU / RAM configuration
-- 🧠 NPU support
-- 💾 Local data processing
-- 🔒 Privacy-focused architecture
+Public fork. The repository describes Mercy Framework as a FiveM framework released by Mercy Collective (NoPixel-inspired), including a voice server, under GPL-3.0.
 
-The application is designed around modern Android design principles with a strong focus on local processing and performance.
+### [fivem-vehiclehud](https://github.com/Pizzakaufen/fivem-vehiclehud)
 
----
+Public fork. The repository describes it as a simple FiveM HUD for vehicles.
 
-### 🤖 AI & Automation
-
-AI is another area I'm actively experimenting with.
-
-I'm interested in building applications where AI is integrated directly into the workflow instead of simply being a chatbot.
-
-#### Areas I'm exploring
-
-- 🧠 Local LLMs
-- 📱 On-device AI
-- 🤖 AI-powered Android applications
-- 💬 Discord AI bots
-- 📝 AI-assisted writing
-- ⚙️ Automation
-- 🔌 API integrations
-- 🧠 NPU acceleration
-- 📦 Local model management
-
----
-
-### 🎨 UI/UX & Design
-
-I also enjoy designing modern interfaces and visual systems.
-
-My preferred design direction combines:
-
-- 🌙 Dark Mode
-- ✨ Smooth animations
-- 📐 Clean layouts
-- 🎨 Modern typography
-- 📱 Material Design
-- 📱 Samsung One UI-inspired interfaces
-- 🧩 Modular components
-- ⚡ Responsive interactions
-- 🎮 Game-inspired interfaces
-
-I particularly enjoy creating FiveM NUI interfaces and modern Android applications.
-
----
-
-### 🧪 Other Projects & Experiments
-
-Besides my main projects, I regularly work on smaller tools, experiments and prototypes.
-
-These include:
-
-- 🎮 FiveM resources
-- 🤖 AI experiments
-- 💬 Discord bots
-- 📱 Android prototypes
-- 🌐 Web applications
-- 🖥️ Admin dashboards
-- 🗄️ Database projects
-- ⚙️ Server tools
-- 🔐 Security experiments
-- ⚡ Performance tools
-- 🎨 UI concepts
-- 🧩 Developer utilities
-
-Some of these projects are public, while others are private experiments or personal tools.
-
----
-
-## 📊 GitHub Stats
+## 📊 GitHub stats
 
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=Pizzakaufen&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub Stats">
@@ -206,10 +100,10 @@ Some of these projects are public, while others are private experiments or perso
 
 <p>
   <a href="https://github.com/Pizzakaufen">
-    <img src="https://img.shields.io/badge/GitHub-Pizzakaufen-181717?style=for-the-badge&amp;logo=github" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-Pizzakaufen-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
   </a>
   <a href="https://pizzakaufen.github.io/">
-    <img src="https://img.shields.io/badge/Website-Project%20Reload-333?style=for-the-badge&amp;logo=googlechrome" alt="Website">
+    <img src="https://img.shields.io/badge/Website-pizzakaufen.github.io-181717?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website">
   </a>
   <a href="https://discord.com/users/1429086075435089976">
     <img src="https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord">
